@@ -1,0 +1,44 @@
+header{
+    display: flex;
+    background-color:mediumaquamarine;
+    width: 100%;}
+header ul{
+    display: flex;
+}
+header ul li{
+    list-style: none;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+.profile-introduction h2{
+    display: inline-block;
+    border-bottom: 1px solid #000;
+    padding-bottom: 3px;
+}
+.profile-image{
+    display: flex;
+
+}
+.image1{
+    flex-direction: column;
+    margin-right: 20px;
+}
+.image2{
+    flex-direction: column;
+}
+.profile-image img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+h2{
+    display: inline-block;
+    border-bottom: 1px solid #000;
+    padding-bottom: 3px;
+}
+.profile-skills ul{ 
+    list-style: none;
+    padding-left: 0;
+    
+}
